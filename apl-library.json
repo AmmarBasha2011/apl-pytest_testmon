@@ -1,0 +1,20 @@
+{
+  "name": "pytest_testmon",
+  "package": "pytest-testmon",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_testmon — مكتبة testmon للغة APL للغة APL",
+  "description": "مكتبة testmon للغة APL. كلمات عربية للغة APL تلف حزمة testmon.",
+  "entry": "pytest_testmon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-testmon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_testmon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_testmon"
+}
