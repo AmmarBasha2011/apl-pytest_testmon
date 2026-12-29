@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pytest_testmon للغة APL
 
 مكتبة testmon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `testmon`.
